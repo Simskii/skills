@@ -1,0 +1,28 @@
+# Environment and secrets
+.env
+*.env
+.env.*
+!.env.example
+
+# API keys
+**/api_key*
+**/secrets*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+
+# Logs
+*.log
+
+# Temp files
+tmp/
+temp/
+*.tmp
