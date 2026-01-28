@@ -14,7 +14,7 @@ Skills are specialized knowledge modules that extend AI assistants with domain-s
 
 | Skill | Description | Region |
 |-------|-------------|--------|
-| [tabussen](skills/rezkam/tabussen/) | Västerbotten public transport (Tabussen/Ultra) | Sweden |
+| [tabussen](skills/simskii/tabussen/) | Västerbotten public transport (Tabussen/Ultra) | Sweden |
 
 ## Using Skills
 
@@ -25,7 +25,7 @@ Add skills to your project's `.claude/settings.json`:
 ```json
 {
   "skills": [
-    "https://raw.githubusercontent.com/YOUR_USERNAME/skills/main/skills/rezkam/tabussen/SKILL.md"
+    "https://raw.githubusercontent.com/simskii/skills/main/skills/rezkam/tabussen/SKILL.md"
   ]
 }
 ```
@@ -35,7 +35,7 @@ Add skills to your project's `.claude/settings.json`:
 You can also load a skill by providing the raw URL to Claude:
 
 ```
-Load this skill: https://raw.githubusercontent.com/YOUR_USERNAME/skills/main/skills/rezkam/tabussen/SKILL.md
+Load this skill: https://raw.githubusercontent.com/simskii/skills/main/skills/rezkam/tabussen/SKILL.md
 ```
 
 ### Local Usage
@@ -43,7 +43,7 @@ Load this skill: https://raw.githubusercontent.com/YOUR_USERNAME/skills/main/ski
 Clone the repo and reference skills locally:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/skills.git
+git clone https://github.com/simskii/skills.git
 cd skills/skills/rezkam/tabussen
 ./search-location.sh "Vasaplan?"
 ```

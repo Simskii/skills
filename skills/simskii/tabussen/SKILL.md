@@ -4,7 +4,7 @@ description: Västerbotten & Umeå public transport trip planner (Tabussen/Ultra
 license: MIT
 compatibility: Requires curl, jq. Works with Claude Code and compatible agents.
 metadata:
-  author: rezkam
+  author: simskii
   version: "1.0.0"
   region: sweden-vasterbotten
 ---
