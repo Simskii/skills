@@ -14,7 +14,7 @@ Skills are specialized knowledge modules that extend AI assistants with domain-s
 
 | Skill | Description | Region |
 |-------|-------------|--------|
-| [tabussen](skills/simskii/tabussen/) | Västerbotten public transport (Tabussen/Ultra) | Sweden |
+| [tabussen](simskii/tabussen/) | Västerbotten public transport (Tabussen/Ultra) | Sweden |
 
 ## Using Skills
 
@@ -25,7 +25,7 @@ Add skills to your project's `.claude/settings.json`:
 ```json
 {
   "skills": [
-    "https://raw.githubusercontent.com/simskii/skills/main/skills/rezkam/tabussen/SKILL.md"
+    "https://raw.githubusercontent.com/Simskii/skills/main/simskii/tabussen/SKILL.md"
   ]
 }
 ```
@@ -35,7 +35,7 @@ Add skills to your project's `.claude/settings.json`:
 You can also load a skill by providing the raw URL to Claude:
 
 ```
-Load this skill: https://raw.githubusercontent.com/simskii/skills/main/skills/rezkam/tabussen/SKILL.md
+Load this skill: https://raw.githubusercontent.com/Simskii/skills/main/simskii/tabussen/SKILL.md
 ```
 
 ### Local Usage
@@ -43,8 +43,8 @@ Load this skill: https://raw.githubusercontent.com/simskii/skills/main/skills/re
 Clone the repo and reference skills locally:
 
 ```bash
-git clone https://github.com/simskii/skills.git
-cd skills/skills/rezkam/tabussen
+git clone https://github.com/Simskii/skills.git
+cd skills/simskii/tabussen
 ./search-location.sh "Vasaplan?"
 ```
 
@@ -55,12 +55,11 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines on creating and submitting
 ### Skill Structure
 
 ```
-skills/
-└── your-namespace/
-    └── skill-name/
-        ├── SKILL.md      # Required: Main skill documentation
-        ├── README.md     # Optional: Human-readable docs
-        └── *.sh          # Optional: Helper scripts
+your-namespace/
+└── skill-name/
+    ├── SKILL.md      # Required: Main skill documentation
+    ├── README.md     # Optional: Human-readable docs
+    └── *.sh          # Optional: Helper scripts
 ```
 
 ### SKILL.md Format
